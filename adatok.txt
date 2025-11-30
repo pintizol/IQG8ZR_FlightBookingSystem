@@ -1,0 +1,4 @@
+név: Pinti Zoltán
+szak: gazdaságinformatikus
+Neptun-kód: IQG8ZR
+tagozat: távoktatás
